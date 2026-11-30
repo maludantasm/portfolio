@@ -40,7 +40,7 @@ Ao abrir uma imagem, use as setas laterais para os slides e os controles inferio
 
 ## Card Generator e contatos
 
-Coloque screenshots em `src/assets/portfolio/card-generator/`, com nomes ordenáveis como `01-interface.webp`, `02-fluxo.png` e `03-card.jpg`. A primeira será a imagem principal; as demais aparecem na galeria. Vídeos `.mp4` e `.webm` na mesma pasta são exibidos com controles. Use arquivos otimizados e sem informações sensíveis.
+Coloque screenshots em `src/assets/portfolio/card-generator/`, com nomes ordenáveis como `01-interface.webp`, `02-fluxo.png` e `03-card.jpg`. A primeira será a imagem de capa do vídeo ou a imagem principal quando não houver vídeo; as demais aparecem na galeria. O primeiro vídeo `.mp4` ou `.webm` na mesma pasta aparece na apresentação principal com controles; vídeos adicionais aparecem na galeria. Use arquivos otimizados e sem informações sensíveis.
 
 Em `src/data/portfolio.ts`, preencha `cardGenerator.links.tool`, `demo` e `source` com URLs reais. Campos vazios não geram botões. Também é possível editar os textos do case e as áreas de atuação nesse arquivo. Configure `contact.linkedin` e `contact.email` com os dados profissionais; os links só aparecem quando preenchidos.
 
